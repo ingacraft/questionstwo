@@ -1,9 +1,6 @@
 
     const corretas = [
-      1, 2, 2, 2, 2,
-      2, 2, 1, 1, 2,
-      0, 2, 1, 1, 0,
-      2, 1, 3, 1, 2
+      2, 3, 1, 1, 1, 0, 0, 2, 1, 1, 
     ];
 
     let pontuacao = 0;
@@ -27,7 +24,7 @@
 
           if (i === corretas[index]) {
             btn.classList.add('correct');
-            pontuacao += 0.5;
+            pontuacao += 1;
             pontuacaoSpan.textContent = pontuacao.toFixed(1);
           } else {
             btn.classList.add('incorrect');
